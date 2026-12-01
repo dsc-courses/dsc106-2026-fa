@@ -7,6 +7,7 @@ days:
       - name: LEC 18
         type: lecture
         title: Mock Showcase
+        url: https://drive.google.com/file/d/1vqa_e3N2WHmwF_miyO7_0VICb8fGpZ5L/view?usp=sharing
   - date: "2026-12-02"
     events:
       - name: FINAL PROJ
