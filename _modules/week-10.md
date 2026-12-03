@@ -17,8 +17,11 @@ days:
     events:
       - name: LEC 19a
         type: lecture
-        title: Project 3 Award Winners
+        title: Project 2 Awards
       - name: LEC 19b
+        type: lecture
+        title: Project 3 Award Winners
+      - name: LEC 19c
         type: lecture
         title: Video Showcase
 ---
