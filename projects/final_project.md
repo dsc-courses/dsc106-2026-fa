@@ -213,9 +213,19 @@ The showcase uses the same format as the Project 2.5 showcase:
 - Leave at least 4 minutes for the audience to interact with your visualization and/or ask questions. Beyond that, you can allocate the time however you like.
 - No scripts allowed. Every team member should speak.
 
-Attendance at the project showcase is worth 9% of your overall grade. You will
-receive the points if you attend the showcase for the entire duration and
-present your work with your team during your presentation time slot.
+**Grading.** The project showcase is worth 9% of your overall grade. It is out of
+10 points possible. Teams that squarely meet the requirements (Satisfactory column)
+will get 8/10 points. Attendance is graded individually; all other components are
+graded per team.
+
+| Component | Excellent | Satisfactory | Poor |
+| --------- | --------- | ------------ | ---- |
+| **Attendance** *(individual)* | | You are present for your team's entire graded presentation. (+2 points) | You are present for only part of your team's graded presentation. (+1 point) You are not present for your team's graded presentation. (+0 points) |
+| **Pitch** | The pitch is engaging and clearly sets the stage: what the visualization is about, why the team chose this dataset, and why the audience should care. (+2 points) | The pitch explains what the visualization is about and why the team chose this dataset. (+1 point) | There is no pitch, or the team jumps straight into the visualization without context. (+0 points) |
+| **First-plot walkthrough** | The team clearly explains the first plot: what it shows, its visual encoding (marks and channels), and its takeaway. The takeaway ties into a clear narrative. (+3 points) | The team explains what the first plot shows, its visual encoding, and its takeaway, but one part is unclear or rushed. (+2 points) | The walkthrough leaves out the plot's encoding or takeaway, or is hard to follow. (+1 point) |
+| **Delivery** | | No script is used, and every team member speaks. (+1 point) | The team reads from a script, or not every member speaks. (+0 points) |
+| **Time management** | | The talk fits in 9 minutes and leaves at least 4 minutes for the audience to interact with the visualization and/or ask questions. (+1 point) | The talk runs over, or leaves less than 4 minutes for audience interaction. (+0 points) |
+| **Audience interaction** | | The live visualization works during the session, and the team answers audience questions thoughtfully. (+1 point) | The visualization doesn't work during the session, or the team can't answer basic questions about their project. (+0 points) |
 
 ### Team Citizenship Feedback Form (12/11/2026)
 
