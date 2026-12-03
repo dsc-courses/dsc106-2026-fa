@@ -17,11 +17,15 @@ days:
     events:
       - name: LEC 19a
         type: lecture
-        title: Project 2 Awards
+        title: Uncertainty and Review
+        url: https://drive.google.com/file/d/17QlFumi40EjPLlsm5cgd8KRzPZn_O1LP/view?usp=sharing
       - name: LEC 19b
         type: lecture
-        title: Project 3 Award Winners
+        title: Project 2 Awards
       - name: LEC 19c
+        type: lecture
+        title: Project 3 Award Winners
+      - name: LEC 19d
         type: lecture
         title: Video Showcase
 ---
