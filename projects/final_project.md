@@ -98,7 +98,7 @@ Apart from the team registration form, please also submit the Gradescope assignm
 
 - **Deliverables (Wed 12/09, 11:59pm, No slip days allowed)**. Publish your final project web page and updated demo video. You may make final touches to your page after any feedback from our video session. More information about preparing the final deliverables is available in the project deliverables section.
 
-- **Final Project Showcase (HDSI MPR, during your section's final exam slot)**. Section 001: Mon 12/07, 3:00–6:00pm. Section 002: Wed 12/09, 11:30am–2:30pm. All students are required to attend the showcase for their section.
+- **Final Project Showcase (HDSI MPR, during your section's final exam slot)**. Section 001: Mon 12/07, 3:00–6:00pm. Section 002: Wed 12/09, 11:30am–2:30pm. Each slot is split into two 80-minute sessions; check the [showcase assignment sheet](https://docs.google.com/spreadsheets/d/1OaTLw4qCjXU1RfRCgvpk8FJfByZwXJuy2ADl1aXQvsQ/edit?usp=sharing) for your team's date and session. All students are required to attend their assigned session. See [Project Showcase](#project-showcase) below for the format.
 
 ## Project Deliverables
 
@@ -176,7 +176,28 @@ The assignment is out of 20 points possible. Submissions that squarely meet the 
 | **Video: Takeaways**                        |                                                                                                                                                                               | The video ends with an interesting takeaway and explains why your visualization demonstrates this takeaway effectively. What is the one thing that everyone should learn from your visualization? And why does your visualization succeed at explaining it? (+2 points) | The video ends with a takeaway message but the presentation could be improved (e.g. the takeaway isn’t surprising, or focuses too much on the implementation of the visualization), or does not end with a takeaway message at all. (+1 point)                                          |
 | **Creativity and Originality**              | The submission exceeds the assignment requirements, with original insights or a particularly engaging presentation. (up to +1 bonus point)                                    | The submission meets the assignment requirements. (+0 points)                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                         |
 
-### Project Showcase (Section 001: 12/07/2026, Section 002: 12/09/2026)
+### Project Showcase
+
+**When and where:** HDSI MPR. Section 001: Mon 12/07, 3:00–6:00pm. Section 002: Wed 12/09, 11:30am–2:30pm.
+
+Each 3-hour final exam slot is split into two 80-minute sessions, with a 10-minute
+break in between. Check the [showcase assignment sheet](https://docs.google.com/spreadsheets/d/1OaTLw4qCjXU1RfRCgvpk8FJfByZwXJuy2ADl1aXQvsQ/edit?usp=sharing)
+for your team number and which date and session your team is assigned to. If your
+team has members from both sections, leave a comment in column L of the sheet
+**by Thursday** to request a switch.
+
+The showcase uses the same format as the Project 2.5 showcase:
+
+- Some teams present while others listen and interact as the audience.
+- At some point during your session, a TA or the professor will grade your presentation.
+- At the start of your session, find the table with your team number.
+
+**Talk format.** Each team has 9 minutes:
+
+- Open with a pitch that sets the stage: what your visualization is about and why your team chose this dataset.
+- Walk through your very first plot: what it shows, its visual encoding, and its takeaway (narrative).
+- Leave at least 4 minutes for the audience to interact with your visualization and/or ask questions. Beyond that, you can allocate the time however you like.
+- No scripts allowed. Every team member should speak.
 
 Attendance at the project showcase is worth 5% of your overall grade. You will
 receive the points if you attend the showcase for the entire duration and
