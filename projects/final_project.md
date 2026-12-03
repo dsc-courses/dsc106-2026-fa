@@ -129,6 +129,20 @@ Please do not enable the option for YouTube Kids while uploading the video as it
 
 ## Rubric
 
+### Grade Breakdown
+
+The final project is worth 30% of your overall course grade:
+
+| Component                   | Weight |
+| --------------------------- | ------ |
+| Proposal                    | 1%     |
+| Initial Prototype           | 2%     |
+| Demo Video                  | 7%     |
+| Feedback Meeting            | 2%     |
+| Final Deliverables          | 14%    |
+| Project Showcase            | 4%     |
+| **Total**                   | **30%** |
+
 ### Initial Prototype (due 11/18/2026)
 
 - Webpage: 0.5 Point
@@ -199,7 +213,7 @@ The showcase uses the same format as the Project 2.5 showcase:
 - Leave at least 4 minutes for the audience to interact with your visualization and/or ask questions. Beyond that, you can allocate the time however you like.
 - No scripts allowed. Every team member should speak.
 
-Attendance at the project showcase is worth 5% of your overall grade. You will
+Attendance at the project showcase is worth 4% of your overall grade. You will
 receive the points if you attend the showcase for the entire duration and
 present your work with your team during your presentation time slot.
 
