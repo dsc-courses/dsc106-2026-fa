@@ -268,7 +268,7 @@ Here is how we'll compute your grade:
 | Project 2.5         | 14%    |                                                                                                  |
 | Project 3           | 14%    | 13% for submission, 1% for peer review                                                           |
 | Project Checkpoints | 4%     | 2% each for Project 2 and Project 3 checkpoints                                                  |
-| Final Project       | 30%    | 1% for proposal, 2% prototype, 7% video, 2% feedback meeting, 14% final submission, 4% showcase  |
+| Final Project       | 30%    | 1% for proposal, 2% prototype, 7% video, 2% feedback meeting, 9% final submission, 9% showcase    |
 
 ### Late Policy, Slip Days, and Drops
 
